@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc" xml:lang="de">
+<title id="title">Zustandsautomaten und Watchdogs</title><desc id="desc">Die Freigabe gilt aus Bereit. Ein Fehlerübergang dominiert, bis Quittierung und Prüfbedingungen erfüllt sind.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<defs><marker id="tip" markerUnits="strokeWidth" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0 L5 2.5 L0 5 Z" fill="#304c6d"/></marker></defs>
+<g font-family="Arial, sans-serif">
+<text x="480.00" y="49.00" fill="#182842" text-anchor="middle" font-size="30" font-weight="700">Zustandsautomaten und Watchdogs</text>
+<line x1="75.00" y1="70.00" x2="885.00" y2="70.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<rect x="110.00" y="180.00" width="190.00" height="75.00" rx="8" fill="#edf5fc" stroke="#095ab1" stroke-width="2.5"/>
+<text x="205.00" y="224.50" fill="#182842" text-anchor="middle" font-size="20" font-weight="700">Bereit</text>
+<rect x="660.00" y="180.00" width="190.00" height="75.00" rx="8" fill="#edf5fc" stroke="#095ab1" stroke-width="2.5"/>
+<text x="755.00" y="224.50" fill="#182842" text-anchor="middle" font-size="20" font-weight="700">Fahrt</text>
+<rect x="385.00" y="433.00" width="190.00" height="75.00" rx="8" fill="#fff1eb" stroke="#095ab1" stroke-width="2.5"/>
+<text x="480.00" y="477.50" fill="#182842" text-anchor="middle" font-size="20" font-weight="700">Fehler</text>
+<line x1="310.00" y1="195.00" x2="650.00" y2="195.00" stroke="#182842" stroke-width="4" marker-end="url(#tip)"/>
+<text x="480.00" y="176.00" fill="#182842" text-anchor="middle" font-size="18">Freigabe</text>
+<line x1="650.00" y1="238.00" x2="310.00" y2="238.00" stroke="#182842" stroke-width="4" marker-end="url(#tip)"/>
+<text x="480.00" y="262.00" fill="#182842" text-anchor="middle" font-size="18">Ziel erreicht</text>
+<line x1="705.00" y1="265.00" x2="561.00" y2="423.00" stroke="#ab3e13" stroke-width="4" marker-end="url(#tip)"/>
+<text x="735.00" y="358.00" fill="#182842" text-anchor="middle" font-size="18">Fehler / Timeout</text>
+<line x1="397.00" y1="425.00" x2="235.00" y2="266.00" stroke="#127667" stroke-width="4" marker-end="url(#tip)"/>
+<text x="215.00" y="367.00" fill="#182842" text-anchor="middle" font-size="18">Quittierung</text>
+</g></svg>

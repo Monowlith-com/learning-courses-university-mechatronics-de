@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc" xml:lang="de">
+<title id="title">Anforderungen und Nachweise</title><desc id="desc">Eine überprüfbare Anforderung bindet den Einsatzfall an eine auswertbare Messung.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<defs><marker id="tip" markerUnits="strokeWidth" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0 L5 2.5 L0 5 Z" fill="#304c6d"/></marker></defs>
+<g font-family="Arial, sans-serif">
+<text x="480.00" y="49.00" fill="#182842" text-anchor="middle" font-size="30" font-weight="700">Anforderungen und Nachweise</text>
+<line x1="75.00" y1="70.00" x2="885.00" y2="70.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<rect x="34.00" y="218.00" width="178.00" height="98.00" rx="8" fill="#edf5fc" stroke="#095ab1" stroke-width="2.5"/>
+<text x="123.00" y="274.00" fill="#182842" text-anchor="middle" font-size="20" font-weight="700">Einsatzfall</text>
+<rect x="265.00" y="218.00" width="178.00" height="98.00" rx="8" fill="#edf5fc" stroke="#095ab1" stroke-width="2.5"/>
+<text x="354.00" y="261.50" fill="#182842" text-anchor="middle" font-size="20" font-weight="700">Messgröße und</text>
+<text x="354.00" y="286.50" fill="#182842" text-anchor="middle" font-size="20" font-weight="700">Grenze</text>
+<line x1="220.00" y1="267.00" x2="255.00" y2="267.00" stroke="#182842" stroke-width="4" marker-end="url(#tip)"/>
+<rect x="496.00" y="218.00" width="178.00" height="98.00" rx="8" fill="#edf5fc" stroke="#095ab1" stroke-width="2.5"/>
+<text x="585.00" y="274.00" fill="#182842" text-anchor="middle" font-size="20" font-weight="700">Zeitreihe</text>
+<line x1="451.00" y1="267.00" x2="486.00" y2="267.00" stroke="#182842" stroke-width="4" marker-end="url(#tip)"/>
+<rect x="727.00" y="218.00" width="178.00" height="98.00" rx="8" fill="#edf5fc" stroke="#095ab1" stroke-width="2.5"/>
+<text x="816.00" y="274.00" fill="#182842" text-anchor="middle" font-size="20" font-weight="700">Bestehensregel</text>
+<line x1="682.00" y1="267.00" x2="717.00" y2="267.00" stroke="#182842" stroke-width="4" marker-end="url(#tip)"/>
+</g></svg>

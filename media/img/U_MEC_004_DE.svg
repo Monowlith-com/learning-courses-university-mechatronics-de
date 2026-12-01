@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc" xml:lang="de">
+<title id="title">Freikörperbild und Bewegungsbilanz</title><desc id="desc">Die äußeren Kräfte für Fahrt nach rechts. Vertikale Kräfte heben sich auf.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<defs><marker id="tip" markerUnits="strokeWidth" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0 L5 2.5 L0 5 Z" fill="#304c6d"/></marker></defs>
+<g font-family="Arial, sans-serif">
+<text x="480.00" y="49.00" fill="#182842" text-anchor="middle" font-size="30" font-weight="700">Freikörperbild und Bewegungsbilanz</text>
+<line x1="75.00" y1="70.00" x2="885.00" y2="70.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<rect x="366.00" y="235.00" width="228.00" height="124.00" rx="8" fill="#edf5fc" stroke="#095ab1" stroke-width="2.5"/>
+<text x="480.00" y="304.00" fill="#182842" text-anchor="middle" font-size="20" font-weight="700">Schlitten</text>
+<line x1="594.00" y1="297.00" x2="810.00" y2="297.00" stroke="#095ab1" stroke-width="4" marker-end="url(#tip)"/>
+<text x="735.00" y="271.00" fill="#182842" text-anchor="middle" font-size="21">Antriebskraft</text>
+<line x1="366.00" y1="297.00" x2="148.00" y2="297.00" stroke="#095ab1" stroke-width="4" marker-end="url(#tip)"/>
+<text x="222.00" y="271.00" fill="#182842" text-anchor="middle" font-size="21">Reibung und Last</text>
+<line x1="480.00" y1="235.00" x2="480.00" y2="103.00" stroke="#095ab1" stroke-width="4" marker-end="url(#tip)"/>
+<text x="575.00" y="139.00" fill="#182842" text-anchor="middle" font-size="21">Normalkraft</text>
+<line x1="480.00" y1="359.00" x2="480.00" y2="492.00" stroke="#095ab1" stroke-width="4" marker-end="url(#tip)"/>
+<text x="555.00" y="477.00" fill="#182842" text-anchor="middle" font-size="21">Gewicht</text>
+</g></svg>

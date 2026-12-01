@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc" xml:lang="de">
+<title id="title">Gleichstrommotor und Lastlinie</title><desc id="desc">Die Lastlinie bei 0,20 N·m schneidet die Motorkennlinie bei 80 rad/s.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<defs><marker id="tip" markerUnits="strokeWidth" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0 L5 2.5 L0 5 Z" fill="#304c6d"/></marker></defs>
+<g font-family="Arial, sans-serif">
+<text x="480.00" y="49.00" fill="#182842" text-anchor="middle" font-size="30" font-weight="700">Gleichstrommotor und Lastlinie</text>
+<line x1="75.00" y1="70.00" x2="885.00" y2="70.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<line x1="115.00" y1="132.00" x2="115.00" y2="488.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<text x="115.00" y="518.00" fill="#182842" text-anchor="middle" font-size="17">0</text>
+<line x1="245.83" y1="132.00" x2="245.83" y2="488.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<text x="245.83" y="518.00" fill="#182842" text-anchor="middle" font-size="17">20</text>
+<line x1="376.67" y1="132.00" x2="376.67" y2="488.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<text x="376.67" y="518.00" fill="#182842" text-anchor="middle" font-size="17">40</text>
+<line x1="507.50" y1="132.00" x2="507.50" y2="488.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<text x="507.50" y="518.00" fill="#182842" text-anchor="middle" font-size="17">60</text>
+<line x1="638.33" y1="132.00" x2="638.33" y2="488.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<text x="638.33" y="518.00" fill="#182842" text-anchor="middle" font-size="17">80</text>
+<line x1="769.17" y1="132.00" x2="769.17" y2="488.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<text x="769.17" y="518.00" fill="#182842" text-anchor="middle" font-size="17">100</text>
+<line x1="900.00" y1="132.00" x2="900.00" y2="488.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<text x="900.00" y="518.00" fill="#182842" text-anchor="middle" font-size="17">120</text>
+<line x1="115.00" y1="488.00" x2="900.00" y2="488.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<text x="105.00" y="494.00" fill="#182842" text-anchor="end" font-size="17">0</text>
+<line x1="115.00" y1="369.33" x2="900.00" y2="369.33" stroke="#dbe4ed" stroke-width="1.5"/>
+<text x="105.00" y="375.33" fill="#182842" text-anchor="end" font-size="17">0,2</text>
+<line x1="115.00" y1="250.67" x2="900.00" y2="250.67" stroke="#dbe4ed" stroke-width="1.5"/>
+<text x="105.00" y="256.67" fill="#182842" text-anchor="end" font-size="17">0,4</text>
+<line x1="115.00" y1="132.00" x2="900.00" y2="132.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<text x="105.00" y="138.00" fill="#182842" text-anchor="end" font-size="17">0,6</text>
+<line x1="115.00" y1="488.00" x2="900.00" y2="488.00" stroke="#465a73" stroke-width="2"/>
+<line x1="115.00" y1="132.00" x2="115.00" y2="488.00" stroke="#465a73" stroke-width="2"/>
+<text x="507.00" y="560.00" fill="#182842" text-anchor="middle" font-size="23">Drehzahl (rad/s)</text>
+<text x="115.00" y="111.00" fill="#182842" text-anchor="start" font-size="23">Drehmoment (N·m)</text>
+<polyline points="115.00,132.00 900.00,488.00" fill="none" stroke="#095ab1" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="115.00,369.33 900.00,369.33" fill="none" stroke="#ab3e13" stroke-width="4" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<circle cx="638.33" cy="369.33" r="6" fill="#ab3e13"/>
+<line x1="115.00" y1="83.00" x2="147.00" y2="83.00" stroke="#095ab1" stroke-width="3"/>
+<text x="157.00" y="88.00" fill="#182842" text-anchor="start" font-size="17">Motorkennlinie</text>
+<line x1="505.00" y1="83.00" x2="537.00" y2="83.00" stroke="#ab3e13" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="547.00" y="88.00" fill="#182842" text-anchor="start" font-size="17">Lastmoment</text>
+</g></svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc" xml:lang="de">
+<title id="title">Unsicherheit und Entscheidungsgrenzen</title><desc id="desc">Das Messintervall überschneidet die obere Toleranzgrenze.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<defs><marker id="tip" markerUnits="strokeWidth" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0 L5 2.5 L0 5 Z" fill="#304c6d"/></marker></defs>
+<g font-family="Arial, sans-serif">
+<text x="480.00" y="49.00" fill="#182842" text-anchor="middle" font-size="30" font-weight="700">Unsicherheit und Entscheidungsgrenzen</text>
+<line x1="75.00" y1="70.00" x2="885.00" y2="70.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<line x1="160.00" y1="444.00" x2="860.00" y2="444.00" stroke="#465a73" stroke-width="2" marker-end="url(#tip)"/>
+<line x1="213.85" y1="179.00" x2="213.85" y2="453.00" stroke="#dbe4ed" stroke-width="2"/>
+<text x="213.85" y="471.00" fill="#182842" text-anchor="middle" font-size="18">39,5</text>
+<line x1="348.46" y1="179.00" x2="348.46" y2="453.00" stroke="#dbe4ed" stroke-width="2"/>
+<text x="348.46" y="471.00" fill="#182842" text-anchor="middle" font-size="18">39,75</text>
+<line x1="483.08" y1="179.00" x2="483.08" y2="453.00" stroke="#dbe4ed" stroke-width="2"/>
+<text x="483.08" y="471.00" fill="#182842" text-anchor="middle" font-size="18">40</text>
+<line x1="617.69" y1="179.00" x2="617.69" y2="453.00" stroke="#dbe4ed" stroke-width="2"/>
+<text x="617.69" y="471.00" fill="#182842" text-anchor="middle" font-size="18">40,25</text>
+<line x1="752.31" y1="179.00" x2="752.31" y2="453.00" stroke="#dbe4ed" stroke-width="2"/>
+<text x="752.31" y="471.00" fill="#182842" text-anchor="middle" font-size="18">40,5</text>
+<line x1="213.85" y1="235.00" x2="752.31" y2="235.00" stroke="#127667" stroke-width="9"/>
+<line x1="213.85" y1="224.00" x2="213.85" y2="246.00" stroke="#127667" stroke-width="3"/>
+<line x1="752.31" y1="224.00" x2="752.31" y2="246.00" stroke="#127667" stroke-width="3"/>
+<text x="480.00" y="207.00" fill="#182842" text-anchor="middle" font-size="21">Toleranz</text>
+<line x1="676.92" y1="342.00" x2="784.62" y2="342.00" stroke="#ab3e13" stroke-width="9"/>
+<line x1="676.92" y1="331.00" x2="676.92" y2="353.00" stroke="#ab3e13" stroke-width="3"/>
+<line x1="784.62" y1="331.00" x2="784.62" y2="353.00" stroke="#ab3e13" stroke-width="3"/>
+<text x="480.00" y="314.00" fill="#182842" text-anchor="middle" font-size="21">Messintervall</text>
+<text x="510.00" y="525.00" fill="#182842" text-anchor="middle" font-size="21">Position (mm)</text>
+</g></svg>

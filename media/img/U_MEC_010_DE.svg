@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc" xml:lang="de">
+<title id="title">Sensorkennlinie und Kalibrierung</title><desc id="desc">Kalibriergerade und unabhängiger Prüfpunkt bei 20 mm. Die vertikale Skala zeigt die gesamte Nennspanne.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<defs><marker id="tip" markerUnits="strokeWidth" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0 L5 2.5 L0 5 Z" fill="#304c6d"/></marker></defs>
+<g font-family="Arial, sans-serif">
+<text x="480.00" y="49.00" fill="#182842" text-anchor="middle" font-size="30" font-weight="700">Sensorkennlinie und Kalibrierung</text>
+<line x1="75.00" y1="70.00" x2="885.00" y2="70.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<line x1="115.00" y1="132.00" x2="115.00" y2="488.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<text x="115.00" y="518.00" fill="#182842" text-anchor="middle" font-size="17">0</text>
+<line x1="311.25" y1="132.00" x2="311.25" y2="488.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<text x="311.25" y="518.00" fill="#182842" text-anchor="middle" font-size="17">10</text>
+<line x1="507.50" y1="132.00" x2="507.50" y2="488.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<text x="507.50" y="518.00" fill="#182842" text-anchor="middle" font-size="17">20</text>
+<line x1="703.75" y1="132.00" x2="703.75" y2="488.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<text x="703.75" y="518.00" fill="#182842" text-anchor="middle" font-size="17">30</text>
+<line x1="900.00" y1="132.00" x2="900.00" y2="488.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<text x="900.00" y="518.00" fill="#182842" text-anchor="middle" font-size="17">40</text>
+<line x1="115.00" y1="488.00" x2="900.00" y2="488.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<text x="105.00" y="494.00" fill="#182842" text-anchor="end" font-size="17">0</text>
+<line x1="115.00" y1="416.80" x2="900.00" y2="416.80" stroke="#dbe4ed" stroke-width="1.5"/>
+<text x="105.00" y="422.80" fill="#182842" text-anchor="end" font-size="17">0,5</text>
+<line x1="115.00" y1="345.60" x2="900.00" y2="345.60" stroke="#dbe4ed" stroke-width="1.5"/>
+<text x="105.00" y="351.60" fill="#182842" text-anchor="end" font-size="17">1</text>
+<line x1="115.00" y1="274.40" x2="900.00" y2="274.40" stroke="#dbe4ed" stroke-width="1.5"/>
+<text x="105.00" y="280.40" fill="#182842" text-anchor="end" font-size="17">1,5</text>
+<line x1="115.00" y1="203.20" x2="900.00" y2="203.20" stroke="#dbe4ed" stroke-width="1.5"/>
+<text x="105.00" y="209.20" fill="#182842" text-anchor="end" font-size="17">2</text>
+<line x1="115.00" y1="132.00" x2="900.00" y2="132.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<text x="105.00" y="138.00" fill="#182842" text-anchor="end" font-size="17">2,5</text>
+<line x1="115.00" y1="488.00" x2="900.00" y2="488.00" stroke="#465a73" stroke-width="2"/>
+<line x1="115.00" y1="132.00" x2="115.00" y2="488.00" stroke="#465a73" stroke-width="2"/>
+<text x="507.00" y="560.00" fill="#182842" text-anchor="middle" font-size="23">Weg (mm)</text>
+<text x="115.00" y="111.00" fill="#182842" text-anchor="start" font-size="23">Spannung (V)</text>
+<polyline points="115.00,416.80 900.00,132.00" fill="none" stroke="#095ab1" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="115.00" cy="416.80" r="6" fill="#095ab1"/>
+<circle cx="900.00" cy="132.00" r="6" fill="#095ab1"/>
+<circle cx="507.50" cy="270.13" r="6" fill="#ab3e13"/>
+<text x="522.50" y="248.13" fill="#ab3e13" text-anchor="start" font-size="17">1,53 V</text>
+</g></svg>

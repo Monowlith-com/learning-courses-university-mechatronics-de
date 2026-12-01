@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc" xml:lang="de">
+<title id="title">Spannungsteiler und Eingangsbelastung</title><desc id="desc">Oberer und unterer Teilerwiderstand mit parallel angeschlossenem Messeingang.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<defs><marker id="tip" markerUnits="strokeWidth" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0 L5 2.5 L0 5 Z" fill="#304c6d"/></marker></defs>
+<g font-family="Arial, sans-serif">
+<text x="480.00" y="49.00" fill="#182842" text-anchor="middle" font-size="30" font-weight="700">Spannungsteiler und Eingangsbelastung</text>
+<line x1="75.00" y1="70.00" x2="885.00" y2="70.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<polyline points="225.00,160.00 225.00,480.00 700.00,480.00 700.00,330.00 510.00,330.00" fill="none" stroke="#095ab1" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="225.00,160.00 480.00,160.00 480.00,480.00" fill="none" stroke="#095ab1" stroke-width="4" stroke-linejoin="round"/>
+<rect x="418.00" y="189.00" width="124.00" height="60.00" rx="8" fill="#fff" stroke="#095ab1" stroke-width="2.5"/>
+<text x="480.00" y="226.00" fill="#182842" text-anchor="middle" font-size="19">R1</text>
+<rect x="418.00" y="366.00" width="124.00" height="60.00" rx="8" fill="#fff" stroke="#095ab1" stroke-width="2.5"/>
+<text x="480.00" y="403.00" fill="#182842" text-anchor="middle" font-size="19">R2</text>
+<rect x="638.00" y="366.00" width="124.00" height="60.00" rx="8" fill="#fff" stroke="#095ab1" stroke-width="2.5"/>
+<text x="700.00" y="403.00" fill="#182842" text-anchor="middle" font-size="19">Eingang RL</text>
+<circle cx="480.00" cy="330.00" r="6" fill="#095ab1"/>
+<line x1="480.00" y1="330.00" x2="510.00" y2="330.00" stroke="#095ab1" stroke-width="4"/>
+<text x="225.00" y="128.00" fill="#182842" text-anchor="middle" font-size="21">Quelle 5 V</text>
+<text x="575.00" y="309.00" fill="#182842" text-anchor="middle" font-size="21">Ausgang</text>
+<line x1="465.00" y1="495.00" x2="495.00" y2="495.00" stroke="#095ab1" stroke-width="3"/>
+<line x1="471.00" y1="504.00" x2="489.00" y2="504.00" stroke="#095ab1" stroke-width="3"/>
+</g></svg>

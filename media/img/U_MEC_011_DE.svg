@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc" xml:lang="de">
+<title id="title">Encoder und Drehzahlschätzung</title><desc id="desc">Phasenversetzte Rechtecksignale. Jede beobachtete Flanke liefert einen Zählschritt.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<defs><marker id="tip" markerUnits="strokeWidth" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0 L5 2.5 L0 5 Z" fill="#304c6d"/></marker></defs>
+<g font-family="Arial, sans-serif">
+<text x="480.00" y="49.00" fill="#182842" text-anchor="middle" font-size="30" font-weight="700">Encoder und Drehzahlschätzung</text>
+<line x1="75.00" y1="70.00" x2="885.00" y2="70.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<line x1="160.00" y1="240.00" x2="878.00" y2="240.00" stroke="#dbe4ed" stroke-width="2"/>
+<line x1="160.00" y1="405.00" x2="878.00" y2="405.00" stroke="#dbe4ed" stroke-width="2"/>
+<line x1="160.00" y1="483.00" x2="878.00" y2="483.00" stroke="#465a73" stroke-width="2" marker-end="url(#tip)"/>
+<polyline points="160.00,240.00 239.78,240.00 239.78,158.00 399.33,158.00 399.33,240.00 558.89,240.00 558.89,158.00 718.44,158.00 718.44,240.00 878.00,240.00" fill="none" stroke="#095ab1" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="160.00,405.00 319.56,405.00 319.56,323.00 479.11,323.00 479.11,405.00 638.67,405.00 638.67,323.00 798.22,323.00 798.22,405.00 878.00,405.00" fill="none" stroke="#127667" stroke-width="4" stroke-linejoin="round"/>
+<text x="160.00" y="129.00" fill="#182842" text-anchor="start" font-size="22">Signal A</text>
+<text x="160.00" y="302.00" fill="#182842" text-anchor="start" font-size="22">Signal B</text>
+<text x="520.00" y="557.00" fill="#182842" text-anchor="middle" font-size="22">Zeit</text>
+</g></svg>

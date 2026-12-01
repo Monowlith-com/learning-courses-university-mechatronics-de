@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc" xml:lang="de">
+<title id="title">PWM, Leistungsstufe und Strombegrenzung</title><desc id="desc">Zwei idealisierte PWM-Perioden. Der Strom steigt während des Ein-Pulses und fällt in der restlichen Periode.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<defs><marker id="tip" markerUnits="strokeWidth" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0 L5 2.5 L0 5 Z" fill="#304c6d"/></marker></defs>
+<g font-family="Arial, sans-serif">
+<text x="480.00" y="49.00" fill="#182842" text-anchor="middle" font-size="30" font-weight="700">PWM, Leistungsstufe und Strombegrenzung</text>
+<line x1="75.00" y1="70.00" x2="885.00" y2="70.00" stroke="#dbe4ed" stroke-width="1.5"/>
+<line x1="160.00" y1="240.00" x2="878.00" y2="240.00" stroke="#dbe4ed" stroke-width="2"/>
+<line x1="160.00" y1="405.00" x2="878.00" y2="405.00" stroke="#dbe4ed" stroke-width="2"/>
+<line x1="160.00" y1="483.00" x2="878.00" y2="483.00" stroke="#465a73" stroke-width="2" marker-end="url(#tip)"/>
+<line x1="160.00" y1="150.00" x2="160.00" y2="486.00" stroke="#dbe4ed" stroke-width="2"/>
+<text x="160.00" y="515.00" fill="#182842" text-anchor="middle" font-size="17">0</text>
+<line x1="249.75" y1="150.00" x2="249.75" y2="486.00" stroke="#dbe4ed" stroke-width="2"/>
+<text x="249.75" y="515.00" fill="#182842" text-anchor="middle" font-size="17">12,5</text>
+<line x1="519.00" y1="150.00" x2="519.00" y2="486.00" stroke="#dbe4ed" stroke-width="2"/>
+<text x="519.00" y="515.00" fill="#182842" text-anchor="middle" font-size="17">50</text>
+<line x1="608.75" y1="150.00" x2="608.75" y2="486.00" stroke="#dbe4ed" stroke-width="2"/>
+<text x="608.75" y="515.00" fill="#182842" text-anchor="middle" font-size="17">62,5</text>
+<line x1="878.00" y1="150.00" x2="878.00" y2="486.00" stroke="#dbe4ed" stroke-width="2"/>
+<text x="878.00" y="515.00" fill="#182842" text-anchor="middle" font-size="17">100</text>
+<polyline points="160.00,240.00 160.00,162.00 249.75,162.00 249.75,240.00 519.00,240.00 519.00,162.00 608.75,162.00 608.75,240.00 878.00,240.00" fill="none" stroke="#095ab1" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="160.00,405.00 249.75,330.00 519.00,405.00 608.75,330.00 878.00,405.00" fill="none" stroke="#127667" stroke-width="4" stroke-linejoin="round"/>
+<text x="160.00" y="129.00" fill="#182842" text-anchor="start" font-size="22">Schaltspannung</text>
+<text x="160.00" y="302.00" fill="#182842" text-anchor="start" font-size="22">Motorstrom</text>
+<text x="520.00" y="557.00" fill="#182842" text-anchor="middle" font-size="22">Zeit (µs)</text>
+</g></svg>
