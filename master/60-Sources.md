@@ -1,28 +1,24 @@
 ---
-document_id: university_mechatronics_de:quellenverzeichnis
-series_id: university_mechatronics_de:_index
-series_part: 34
-document_version: 1.0.1
-created: '2026-11-28'
-updated: '2026-11-30'
-title: Quellenverzeichnis
-author: Stephan Kühn
-document_type: Begleitseite
-project_name: Learning Courses
-course: Mechatronik
-language: de
-group: Universität
-study_level: Universität · Bachelor-Niveau
-study_role: Kursbegleitung
-categories:
-- Bildung/Lernkurse
-- Universität/Mechatronik
-keywords:
-- Mechatronik
-- Universität
-website: https://monowlith.com
-github: https://github.com/Monowlith-com/learning-courses-university-mechatronics-de
-license: CC BY-NC-SA 4.0 International
+document_id: "university_mechatronics_de:quellenverzeichnis"
+series_id: "university_mechatronics_de:_index"
+series_part: 134
+document_version: "1.6.1"
+created: "2026-11-28"
+updated: "2026-12-01"
+title: "Quellenverzeichnis"
+author: "Stephan Kühn"
+document_type: "Begleitseite"
+project_name: "Learning Courses"
+course: "Mechatronik"
+language: "de"
+group: "Universität"
+study_level: "Universität · Bachelor-Niveau"
+study_role: "Kursbegleitung"
+categories: ["Bildung/Lernkurse", "Universität/Mechatronik"]
+keywords: ["Mechatronik", "Universität"]
+website: "https://monowlith.com"
+github: "https://github.com/Monowlith-com/learning-courses-university-mechatronics-de"
+license: "CC BY-NC-SA 4.0 International"
 ---
 
 # Quellenverzeichnis {#quellenverzeichnis}
@@ -42,6 +38,28 @@ license: CC BY-NC-SA 4.0 International
 - [Northwestern University / Kevin M. Lynch and Frank C. Park – Modern Robotics: Video Supplements](https://modernrobotics.northwestern.edu/nu-gm-book-resource/) · Kapitel 4–6 und 9: Kinematik, Statik, Jacobi-Matrix und Trajektorien · Zuletzt abgerufen: 2026-11-28 · Lektionen [M9-L1](30-M09-L01.md), [M9-L2](30-M09-L02.md), [M9-L3](30-M09-L03.md)
 - [MIT / Russ Tedrake – Underactuated Robotics, Ch. 18: System Identification](https://underactuated.csail.mit.edu/sysid.html) · Parameter Identification for Mechanical Systems: Struktur, Parameter und Anregung · Zuletzt abgerufen: 2026-11-28 · Lektionen [M10-L1](30-M10-L01.md), [M10-L2](30-M10-L02.md)
 
+- [Carol Livermore – MIT OCW 6.777J, Lecture 3 (2007)](https://ocw.mit.edu/courses/6-777j-design-and-fabrication-of-microelectromechanical-devices-spring-2007/6f533cbf3074f26dad3b2e819442dfc5_07lecture03.pdf) · slides 35–36, 52–53: surface micromachining, stiction; text retrieved, screenshot unavailable · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M20-L01](30-M20-L01.md)
+- [A flexible model for studying fringe field effect on parallel plate actuators (2020)](https://link.springer.com/article/10.1186/s43067-020-00022-7) · equations 1, 6–7; ideal pull-in and fringing limitations · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M20-L03](30-M20-L03.md)
+- [Carol Livermore – MIT OCW 6.777J, Lecture 18 (2007)](https://ocw.mit.edu/courses/6-777j-design-and-fabrication-of-microelectromechanical-devices-spring-2007/9976d4ab39b0e55c81f8eda5eb663f27_07lecture18.pdf) · slides 21–24, 28–29: thermal noise and bandwidth; text retrieved, screenshot unavailable · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M20-L03](30-M20-L03.md)
+- [Rüdiger Paschotta – RP Photonics Encyclopedia: Gaussian Beams](https://www.rp-photonics.com/gaussian_beams.html) · Propagation of Gaussian Beams; beam radius, Rayleigh length and aperture fraction · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M20-L02](30-M20-L02.md)
+
+- [Maggioni et al. (2018) – An Adaptive and Hybrid End-Point/Joint Impedance Controller for Lower Limb Exoskeletons](https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00104/full) · Introduction; Joint vs. end-point space formulations; AAN algorithm; proof of concept, not clinical efficacy · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M20-L04](30-M20-L04.md)
+- [Physik Instrumente – Forces & Stiffness](https://www.pi-usa.us/en/expertise/technology/piezo-technology/properties-piezo-actuators/forces-stiffnesses) · Force and Displacement; Typical Load Cases; manufacturer documentation, not independent qualification · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M28-L01](30-M28-L01.md)
+- [MIT OCW 8.03SC – Forced Oscillation and Resonance](https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/782069da3820fc514c10c26ae0c15b01_MIT8_03SCF16_Text_Ch2.pdf) · §2.2, equations 2.14–2.22; page 42 image inspected; subsequent page text inspected, image unavailable · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M28-L04](30-M28-L04.md)
+
+- [Davis & Burns (2008) – Response Time Upper Bounds for Fixed Priority Real-Time Systems](https://www-users.york.ac.uk/~rd17/papers/ResponseTimeUpperBound3.0.pdf) · §3.1, equations 1–2; own synthetic example · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M29-L02](30-M29-L02.md)
+- [scikit-learn – Metrics and scoring: quantifying the quality of predictions](https://scikit-learn.org/stable/modules/model_evaluation.html) · §3.4.4.9, precision, recall and F-measure; own synthetic example · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M26-L05](30-M26-L05.md)
+
+- [NASA – SEH 6.8 Decision Analysis](https://www.nasa.gov/reference/6-8-decision-analysis/) · §6.8.1.2.1–6.8.1.2.6; own synthetic trade study · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M24-L01](30-M24-L01.md)
+- [Universität Stuttgart – Mechatronik M.Sc.](https://www.uni-stuttgart.de/studium/studienangebot/Mechatronik-M.Sc.-00001/) · Zugangsvoraussetzungen / admission requirements; diagnostic is original · Zuletzt abgerufen: 2026-11-29 · Lektionen: [Studienweg](50-Study-Path.md)
+
+- [Lee & Seshia – Introduction to Embedded Systems, v2.3](https://ptolemy.berkeley.edu/books/leeseshia/releases/LeeSeshia_DigitalV2_3.pdf) · §15.2.1–15.2.2, pp. 403–406; original synthetic automaton · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M29-L03](30-M29-L03.md)
+- [MIT OpenCourseWare – Vibration Analysis by Mode Superposition](https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/pages/vibration-analysis-by-mode-superposition/) · Lectures 25–27; original synthetic derivation · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M28-L03](30-M28-L03.md)
+
+- [University of Wisconsin–Madison – CS 537 Notes, Section 12: Deadlock](https://pages.cs.wisc.edu/~bart/537/lecturenotes/s12.html) · Zwei Ressourcen, zyklisches Warten und Vermeidungsprinzipien; eigenes endliches Modell · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M29-L03](30-M29-L03.md)
+- [Russ Tedrake – Underactuated Robotics: Sampling-based motion planning](https://underactuated.mit.edu/planning.html) · Discrete A*: zulässige Heuristik und Graphsuche; eigenes Gittermodell · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M26-L04](30-M26-L04.md)
+- [scikit-learn – Linear Models: Logistic regression](https://scikit-learn.org/stable/modules/linear_model.html) · Abschnitt 1.1.11.1: binäres Logitmodell und L2-Regularisierung; eigener Gradientenabstieg · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M26-L05](30-M26-L05.md)
+
 ## Weitere Curricula {#S2}
 
 - [Hochschule Esslingen – Curriculum 12 MTB Mechatronik](https://heonline.hs-esslingen.de/he/wbstpcs.showSpoTree?pSjNr=11&pStpKnotenNr=121271&pStpStpNr=493) · Curriculum 2024/25: Systementwicklung, Sensorik/Aktorik, Studienprojekte und Wahlmodule · Zuletzt abgerufen: 2026-11-28 · Bezug [M3-L1](30-M03-L01.md), [M4-L1](30-M04-L01.md), [M6-L1](30-M06-L01.md), [M10-L3](30-M10-L03.md)
@@ -51,7 +69,6 @@ license: CC BY-NC-SA 4.0 International
 
 [Kursübersicht – Mechatronik](20-Overview.md)
 
-
 ## Einführung – Quellenzuordnung {#S4}
 
 [Einführung](10-Introduction.md#S9) verwendet folgende bereits oben dokumentierte Quellen:
@@ -60,3 +77,118 @@ license: CC BY-NC-SA 4.0 International
 - University of Waterloo – Mechatronics Engineering degree
 - NIST – TN 1297, Section 5: Combined Standard Uncertainty
 - MIT / Russ Tedrake – Underactuated Robotics, Ch. 18: System Identification
+
+## Quellen der Erweiterungsmodule {#S5}
+
+- [NASA – SEH 2.0 Fundamentals of Systems Engineering](https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/) · Abschnitte 2.4 und 2.5: Verifikation, Validierung und Abwägung · Zuletzt abgerufen: 2026-11-29 · Lektionen: [Einführung](10-Introduction.md), [M24-L01](30-M24-L01.md), [M24-L04](30-M24-L04.md), [M24-L05](30-M24-L05.md), [M28-L05](30-M28-L05.md), [M30-L01](30-M30-L01.md), [M30-L05](30-M30-L05.md)
+- [UC Berkeley – Overview of EECS 149/249A](https://ptolemy.berkeley.edu/projects/chess/eecs149/overview.html) · Modellbildung, physikalische Schnittstellen, Echtzeit und Verteilung · Zuletzt abgerufen: 2026-11-29 · Lektionen: [Einführung](10-Introduction.md), [M29-L02](30-M29-L02.md), [M29-L03](30-M29-L03.md)
+- [Lynch & Park – Modern Robotics, 11.1: Control System Overview](https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-1-control-system-overview/) · Bewegungs-, Kraft- und Impedanzregelung · Zuletzt abgerufen: 2026-11-29 · Lektionen: [Einführung](10-Introduction.md), [M26-L02](30-M26-L02.md), [M26-L05](30-M26-L05.md)
+- [MIT OCW – Stresses in Beams](https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/resources/mit3_11f99_bstress/) · Ressourcenseite: Balkenspannung; PDF-Prüfung offen · Quellenkandidat; Prüfnachweis separat, fachliche Endprüfung offen · Lektionen: [M11-L01](30-M11-L01.md), [M11-L05](30-M11-L05.md) · Zuletzt abgerufen: 2026-11-29
+- [MIT OCW – Beam Displacements](https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/resources/mit3_11f99_bdisp/) · Ressourcenseite: Balkendurchbiegung; PDF-Prüfung offen · Quellenkandidat; Prüfnachweis separat, fachliche Endprüfung offen · Lektionen: [M11-L01](30-M11-L01.md), [M11-L05](30-M11-L05.md) · Zuletzt abgerufen: 2026-11-29
+- [MIT OCW – Fatigue](https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/resources/mit3_11f99_fatigue-1/) · Ressourcenseite: Ermüdung; Goodman-Beleg offen · Quellenkandidat; Prüfnachweis separat, fachliche Endprüfung offen · Lektionen: [M11-L02](30-M11-L02.md) · Zuletzt abgerufen: 2026-11-29
+- [SKF Evolution – Bearings that slide and roll](https://evolution.skf.com/bearings-that-slide-and-roll/) · Lagerlebensdauer und Rollenlagerexponent; Gleichungsprüfung offen · Quellenkandidat; Prüfnachweis separat, fachliche Endprüfung offen · Lektionen: [M11-L03](30-M11-L03.md) · Zuletzt abgerufen: 2026-11-29
+- [MIT OCW – Design Handbook: Engineering Drawing and Sketching](https://ocw.mit.edu/courses/2-007-design-and-manufacturing-i-spring-2009/pages/related-resources/drawing_and_sketching/) · Dimensioning und Bezugsflächen · Quellenkandidat; Prüfnachweis separat, fachliche Endprüfung offen · Lektionen: [M11-L04](30-M11-L04.md), [M11-L05](30-M11-L05.md) · Zuletzt abgerufen: 2026-11-29
+- [MIT OCW – Notes on Variation and Quality](https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/mit2_008_s25_lec11a.pdf) · PDF-Text: Variation und Qualität; visuelle Prüfung offen · Quellenkandidat; Prüfnachweis separat, fachliche Endprüfung offen · Lektionen: [M11-L04](30-M11-L04.md) · Zuletzt abgerufen: 2026-11-29
+- [MIT OCW – Computation Structures, 5.1 Annotated Slides](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c5/c5s1/) · Folien 5.1: Setup-, Hold- und Registerzeiten · Quellenkandidat; Webtext abgerufen, abschließende Belegprüfung offen · Lektionen: [M12-L01](30-M12-L01.md) · Zuletzt abgerufen: 2026-11-29
+- [MIT OCW – Computation Structures, 6.1 Annotated Slides](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c6/c6s1/) · Folien 6.1: Zustandsautomaten, Register und Metastabilität · Quellenkandidat; Webtext abgerufen, abschließende Belegprüfung offen · Lektionen: [M12-L01](30-M12-L01.md) · Zuletzt abgerufen: 2026-11-29
+- [Analog Devices – AC and DC Data Acquisition Signal Chains Made Easy](https://www.analog.com/en/resources/analog-dialogue/articles/ac-and-dc-data-acquisition-signal-chains-made-easy.html) · Quantisierung, Aliasing und Filterung · Quellenkandidat; Webtext abgerufen, abschließende Belegprüfung offen · Lektionen: [M12-L02](30-M12-L02.md), [M12-L05](30-M12-L05.md) · Zuletzt abgerufen: 2026-11-29
+- [Analog Devices – Types of ADCs and DACs](https://www.analog.com/en/resources/technical-articles/types-of-adcs-and-dacs.html) · Apertur, Einschwingzeit, Auflösung und Anstiegsgeschwindigkeit · Quellenkandidat; Webtext abgerufen, abschließende Belegprüfung offen · Lektionen: [M12-L02](30-M12-L02.md) · Zuletzt abgerufen: 2026-11-29
+- [Microchip – ATtiny416/417/814/816/817 Automotive, 25.3.2.2 Frame Formats](https://onlinedocs.microchip.com/oxy/GUID-B990D80E-52D0-4869-8631-E8A045F89631-en-US-4/GUID-24859506-5273-4ECA-A26F-0DABBF7D777C.html) · §25.3.2.2: UART-Rahmenformat · Quellenkandidat; Webtext abgerufen, abschließende Belegprüfung offen · Lektionen: [M12-L03](30-M12-L03.md), [M12-L05](30-M12-L05.md) · Zuletzt abgerufen: 2026-11-29
+- [TI – SNVAA45, inductive discharge](https://www.ti.com/document-viewer/lit/html/SNVAA45) · SNVAA45: Freilauf, Klemmung und Entladezeit · Quellenkandidat; Webtext abgerufen, abschließende Belegprüfung offen · Lektionen: [M12-L04](30-M12-L04.md) · Zuletzt abgerufen: 2026-11-29
+- [Analog Devices – The ABCs of Analog to Digital Converters: How ADC Errors Affect System Performance](https://www.analog.com/en/resources/technical-articles/the-abcs-of-analog-to-digital-converters-how-adc-errors-affect-system-performance.html) · Offset, Verstärkung, Kalibrierung und Rauschen · Quellenkandidat; Webtext abgerufen, abschließende Belegprüfung offen · Lektionen: [M12-L05](30-M12-L05.md) · Zuletzt abgerufen: 2026-11-29
+- [MIT OCW – Lecture 8: Convolution](https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/resources/lecture-8-convolution/) · Vorlesungsbeschreibung: verschobene Impulsantworten · Quellenkandidat; Webtext abgerufen, abschließende Belegprüfung offen · Lektionen: [M13-L01](30-M13-L01.md) · Zuletzt abgerufen: 2026-11-29
+- [MIT OCW – Lecture 6: Laplace Transform](https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/resources/lecture-6-laplace-transform/) · Vorlesungsbeschreibung: Eigenschaften und inverse Laplace-Transformation · Quellenkandidat; Webtext abgerufen, abschließende Belegprüfung offen · Lektionen: [M13-L02](30-M13-L02.md) · Zuletzt abgerufen: 2026-11-29
+- [MIT OCW – Lecture 16: Fourier Transform](https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/resources/lecture-16-fourier-transform/) · Vorlesungsbeschreibung: Fourier- und Laplace-Transformation · Quellenkandidat; Webtext abgerufen, abschließende Belegprüfung offen · Lektionen: [M13-L02](30-M13-L02.md) · Zuletzt abgerufen: 2026-11-29
+- [MIT OCW – Lecture 11: Continuous-Time Frequency Response and Bode Plot](https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/resources/lecture-11-continuous-time-ct-frequency-response-and-bode-plot/) · Vorlesungsbeschreibung: Pole, Nullstellen, Asymptoten und Güte · Quellenkandidat; Webtext abgerufen, abschließende Belegprüfung offen · Lektionen: [M13-L03](30-M13-L03.md) · Zuletzt abgerufen: 2026-11-29
+- [MIT OCW – Systems, Modeling, and Control II, Lecture 32](https://ocw.mit.edu/courses/2-004-systems-modeling-and-control-ii-fall-2007/resources/lecture32/) · Vorlesungsbeschreibung: Verstärkungs-/Phasenreserve, Dämpfung und Bandbreite · Quellenkandidat; Webtext abgerufen, abschließende Belegprüfung offen · Lektionen: [M13-L03](30-M13-L03.md), [M13-L04](30-M13-L04.md) · Zuletzt abgerufen: 2026-11-29
+- [MIT OCW – Lecture 7: Stability via Frequency Response](https://ocw.mit.edu/courses/res-6-010-electronic-feedback-systems-spring-2013/resources/lecture-7-stability-via-frequency-response/) · Vorlesungsbeschreibung: Nyquist-Kriterium und relative Stabilität · Quellenkandidat; Webtext abgerufen, abschließende Belegprüfung offen · Lektionen: [M13-L04](30-M13-L04.md) · Zuletzt abgerufen: 2026-11-29
+- [SciPy – cont2discrete](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.cont2discrete.html) · API-Referenz: ZOH, Euler und Tustin · Quellenkandidat; Webtext abgerufen, abschließende Belegprüfung offen · Lektionen: [M13-L05](30-M13-L05.md), [M22-L05](30-M22-L05.md) · Zuletzt abgerufen: 2026-11-29
+- [SciPy – bilinear](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.bilinear.html) · API-Referenz: bilineare Substitution und Frequenzverzerrung · Quellenkandidat; Webtext abgerufen, abschließende Belegprüfung offen · Lektionen: [M13-L05](30-M13-L05.md) · Zuletzt abgerufen: 2026-11-29
+- [MIT OCW / James L. Kirtley Jr. – Permanent Magnet “Brushless DC” Motors](https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/c5edfb0f28f7c1b1b4d1588f179074c6_MIT6_685F13_chapter7.pdf) · Abschnitt 3.3: Drehmoment und Betriebsgrenzen · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M14-L01](30-M14-L01.md)
+- [MIT OCW – Electric Machines: Course Notes](https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/pages/course-notes/) · Kapitelübersicht zu Magnetkräften und Induktivitäten (Vertiefung) · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M14-L02](30-M14-L02.md)
+- [MIT OCW – Analysis and Design of Feedback Control Systems: Labs](https://ocw.mit.edu/courses/2-14-analysis-and-design-of-feedback-control-systems-spring-2014/pages/labs/) · Labore 5–7: Strom-, Drehzahl- und Positionsregelung (Vertiefung) · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M14-L03](30-M14-L03.md)
+- [MIT OCW – Analysis and Design of Feedback Control Systems: Design Project](https://ocw.mit.edu/courses/2-14-analysis-and-design-of-feedback-control-systems-spring-2014/pages/design-project/) · Projektbeschreibung: innerer Stromkreis vor Positionsregler · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M14-L03](30-M14-L03.md)
+- [OpenStax – University Physics Volume 1, 14.3 Pascal’s Principle and Hydraulics](https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics) · Abschnitt 14.3: Kraft und Druckfläche · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M14-L04](30-M14-L04.md)
+- [MIT OCW – How and Why Machines Work: Study Materials](https://ocw.mit.edu/courses/2-000-how-and-why-machines-work-spring-2002/pages/study-materials/) · Fluid Power: weiterführende Unterlagen · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M14-L04](30-M14-L04.md)
+- [U.S. Department of Energy – Motor Systems](https://www.energy.gov/cmei/ito/motor-systems) · Systemeffizienz und Teillast (Vertiefung) · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M14-L05](30-M14-L05.md)
+- [Zephyr Project – Interrupts](https://docs.zephyrproject.org/latest/kernel/services/interrupts.html) · Interruptkontext und Prioritäten · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M15-L01](30-M15-L01.md)
+- [Zephyr Project – Direct Memory Access (DMA)](https://docs.zephyrproject.org/latest/hardware/peripherals/dma.html) · Overview und Synchronization and Ownership: DMA und Cache-Kohärenz · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M15-L01](30-M15-L01.md)
+- [Zephyr Project – Device Driver Model](https://docs.zephyrproject.org/latest/kernel/drivers/index.html) · Introduction: Treiberabstraktion und Initialisierung · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M15-L02](30-M15-L02.md)
+- [AWS / FreeRTOS – Intertask coordination](https://docs.aws.amazon.com/freertos/latest/userguide/inter-task-coordination.html) · Queues; Semaphores and mutexes; Direct-to-task notifications: Synchronisation und Prioritätsvererbung · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M15-L03](30-M15-L03.md)
+- [Zephyr Project – Scheduling](https://docs.zephyrproject.org/latest/kernel/services/scheduling/index.html) · Concepts: prioritätsbasierte Task-Auswahl und Umschaltung · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M15-L04](30-M15-L04.md)
+- [University of Waterloo / Ken Salem – CS452 F23 Lecture Notes, Lecture 17](https://student.cs.uwaterloo.ca/~cs452/F23/lectures/lec17.html) · Abschnitt 1: Critical Instant, Rate Monotonic und Auslastungstest; weiterführender Beleg · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M15-L04](30-M15-L04.md)
+- [Zephyr Project – Test Framework](https://docs.zephyrproject.org/latest/develop/test/ztest.html) · Einleitung und Quick start: Unit- und Integrationstests · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M15-L05](30-M15-L05.md)
+- [NASA – Systems Engineering Handbook, 6.3](https://www.nasa.gov/reference/6-0-crosscutting-technical-management/) · 6.3.1.2–6.3.1.3: Schnittstellenkontrolle und Integration · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M16-L01](30-M16-L01.md)
+- [NASA – Systems Engineering Handbook, 5.4](https://www.nasa.gov/reference/5-0-product-realization/) · Abschnitt 5.4: Validierungszweck, Planung, Berichte · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M16-L01](30-M16-L01.md), [M16-L04](30-M16-L04.md), [M16-L05](30-M16-L05.md)
+- [NIST/SEMATECH – Choosing an experimental design](https://www.itl.nist.gov/div898/handbook/pri/section3/pri3.htm) · Abschnitt 5.3: Versuchsplantypen und Blockbildung · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M16-L02](30-M16-L02.md)
+- [NIST/SEMATECH – Two-level full factorial designs](https://www.itl.nist.gov/div898/handbook/pri/section3/pri3331.htm) · Abschnitt 5.3.3.3.1: vollständiger Zweistufenplan · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M16-L02](30-M16-L02.md)
+- [NIST/SEMATECH – Steps](https://www.itl.nist.gov/div898/handbook/mpc/section5/mpc521.htm) · Abschnitt 2.5.2.1: Typ A/B und Unsicherheitsbudget · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M16-L02](30-M16-L02.md), [M16-L04](30-M16-L04.md)
+- [Python – time](https://docs.python.org/3/library/time.html) · monotonic und monotonic_ns: lokale Zeitdifferenzen · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M16-L03](30-M16-L03.md)
+- [NIST/SEMATECH – Propagation of error considerations](https://www.itl.nist.gov/div898/handbook/mpc/section5/mpc55.htm) · Abschnitt 2.5.5: Sensitivitäten, Kovarianzen und linearisierte Unsicherheit · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M16-L04](30-M16-L04.md)
+- [SciPy – scipy.signal.step](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.step.html) · Parameter und Rückgaben der LTI-Sprungantwort · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M16-L05](30-M16-L05.md)
+- [MIT OCW – Unified Engineering, Thermodynamics, Chapter 6](https://ocw.mit.edu/ans7870/16/16.unified/thermoF03/chapter_6.htm) · Stationäre Energiebilanz; Gleichungen teilweise als Bilder · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M17-L01](30-M17-L01.md), [M17-L05](30-M17-L05.md)
+- [OpenStax – University Physics 1, 14.5](https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics) · Volumenstrom und Geschwindigkeit, Gl. 14.13 · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M17-L01](30-M17-L01.md)
+- [OpenStax – University Physics 2, 1.4](https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry) · Wärmeübertragung und Energiebilanz · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M17-L01](30-M17-L01.md), [M17-L02](30-M17-L02.md), [M17-L05](30-M17-L05.md)
+- [OpenStax – University Physics 2, 1.6](https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer) · Wärmeleitung und Konvektion · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M17-L02](30-M17-L02.md)
+- [MIT OCW – 2.051 Introduction to Heat Transfer](https://ocw.mit.edu/courses/2-051-introduction-to-heat-transfer-fall-2015/pages/syllabus/) · Themenübersicht: Wärmewiderstand und konzentrierte Wärmekapazität (kein Gleichungsbeleg) · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M17-L02](30-M17-L02.md)
+- [DOE Handbook (1992), Head Loss – Engineering Library mirror](https://engineeringlibrary.org/reference/head-loss-fluid-flow-doe-handbook) · Darcy-Gleichung 3-14 und Reibungsfaktor; Spiegelquelle, Freigabe offen · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M17-L03](30-M17-L03.md)
+- [DOE Handbook (1992), Centrifugal Pumps – Engineering Library mirror](https://engineeringlibrary.org/reference/centrifugal-pumps-fluid-flow-doe-handbook) · Systemkennlinie und Betriebspunkt; Spiegelquelle, Freigabe offen · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M17-L03](30-M17-L03.md), [M17-L05](30-M17-L05.md)
+- [OpenStax – University Physics 1, 14.7](https://openstax.org/books/university-physics-volume-1/pages/14-7-viscosity-and-turbulence) · Hydraulischer Widerstand bei laminarer Strömung, Gl. 14.18–14.19 · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M17-L03](30-M17-L03.md), [M17-L04](30-M17-L04.md)
+- [OpenStax – University Physics 1, 12.3](https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus) · Kompressionsmodul und volumetrische Dehnung · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M17-L04](30-M17-L04.md)
+- [ABB – Object: Function Block](https://help.plc.abb.com/_cds_obj_fb.html) · Fachabschnitt: 4–12 · Domainfreigabe offen · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M18-L01](30-M18-L01.md)
+- [NIST SP 800-82 Rev. 3 – Guide to Operational Technology (OT) Security](https://csrc.nist.gov/pubs/sp/800/82/r3/final) · Abstract: SPS/SCADA im OT-Kontext; Zuverlässigkeit, Sicherheit und Risikogrenzen (kein Beleg der Lehrrechnung) · Zuletzt abgerufen: 2026-12-01 · Lektionen: [M18-L01](30-M18-L01.md), [M18-L04](30-M18-L04.md), [M18-L05](30-M18-L05.md)
+- [PI – PROFINET Technology Description](https://www.profinet.com/profinet-explained/technology-description) · Fachabschnitt: 54–68 · Domainfreigabe offen · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M18-L02](30-M18-L02.md)
+- [OPC Foundation – OPC 10000-3, §4.4](https://reference.opcfoundation.org/specs/OPC-10000-3/4.4) · Fachabschnitt: 330–353 · Domainfreigabe offen · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M18-L03](30-M18-L03.md)
+- [OPC Foundation – OPC 10000-4, §7.11](https://reference.opcfoundation.org/specs/OPC-10000-4/7.11) · Fachabschnitt: 426–466 · Domainfreigabe offen · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M18-L03](30-M18-L03.md)
+- [OPC Foundation – OPC 10000-5, §6.4](https://reference.opcfoundation.org/specs/OPC-10000-5/6.4) · Fachabschnitt: 364–375 · Domainfreigabe offen · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M18-L04](30-M18-L04.md)
+- [Python – unittest: Unit testing framework](https://docs.python.org/3/library/unittest.html) · Basic example: Testfälle und Assertions für automatisierte Funktionstests · Zuletzt abgerufen: 2026-12-01 · Lektionen: [M18-L05](30-M18-L05.md)
+- [MIT OCW – Bathe, Lecture 3 (2010)](https://ocw.mit.edu/courses/res-2-002-finite-element-procedures-for-solids-and-structures-spring-2010/resources/lecture-3/) · Fundstelle: Vorlesungsübersicht · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M19-L01](30-M19-L01.md), [M19-L02](30-M19-L02.md), [M19-L05](30-M19-L05.md)
+- [MIT OCW – Bathe, Lecture 4 (2010)](https://ocw.mit.edu/courses/res-2-002-finite-element-procedures-for-solids-and-structures-spring-2010/resources/lecture-4/) · Fundstelle: Vorlesungsübersicht · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M19-L01](30-M19-L01.md), [M19-L03](30-M19-L03.md), [M19-L05](30-M19-L05.md)
+- [MIT OCW – Radovitzky, Techniques for Structural Analysis and Design (2005)](https://ocw.mit.edu/courses/16-21-techniques-for-structural-analysis-and-design-spring-2005/pages/lecture-notes/) · Fundstelle: Vorlesungsübersicht · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M19-L01](30-M19-L01.md), [M19-L02](30-M19-L02.md), [M19-L03](30-M19-L03.md), [M19-L05](30-M19-L05.md)
+- [A. F. Bower – Applied Mechanics of Solids, §8.1](https://solidmechanics.org/text/Chapter8_1/Chapter8_1.htm) · Fundstelle: §8.1.1–8.1.5 · Domainfreigabe offen · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M19-L01](30-M19-L01.md), [M19-L02](30-M19-L02.md), [M19-L03](30-M19-L03.md), [M19-L05](30-M19-L05.md)
+- [SciPy – scipy.linalg.eigh](https://docs.scipy.org/doc/scipy/reference/generated/scipy.linalg.eigh.html) · Fundstelle: Parameters, Notes · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M19-L04](30-M19-L04.md), [M23-L03](30-M23-L03.md)
+- [MIT OCW – Vandiver, Lecture 24 (2011)](https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/resources/lecture-24-modal-analysis-orthogonality-mass-stiffness-damping-matrix/) · Fundstelle: Vorlesungsübersicht · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M19-L04](30-M19-L04.md)
+- [MIT OCW – Design and Fabrication of Microelectromechanical Devices, Calendar (2007)](https://ocw.mit.edu/courses/6-777j-design-and-fabrication-of-microelectromechanical-devices-spring-2007/pages/calendar/) · Fundstelle: Vorlesungsplan · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M20-L01](30-M20-L01.md), [M20-L05](30-M20-L05.md)
+- [F. Chollet, H. B. Liu – A not so short Introduction to Micro Electromechanical Systems (2006), MIT OCW](https://ocw.mit.edu/courses/2-674-micro-nano-engineering-laboratory-spring-2016/b16097f3abe75a9c249f50a0f5c5c957_MIT2_674S16_IntroToMEMS.pdf) · Fundstelle: §2.1, S. 11–12 (Textabruf) · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M20-L01](30-M20-L01.md)
+- [OpenStax – University Physics 1, §15.1](https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion) · Fundstelle: §15.1 · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M20-L01](30-M20-L01.md), [M20-L02](30-M20-L02.md), [M20-L03](30-M20-L03.md)
+- [OpenStax – University Physics 3, §3.5](https://openstax.org/books/university-physics-volume-3/pages/3-5-the-michelson-interferometer) · Fundstelle: §3.5 · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M20-L02](30-M20-L02.md), [M20-L05](30-M20-L05.md)
+- [Analog Devices – Accelerometer](https://www.analog.com/en/resources/glossary/accelerometer.html) · Fundstelle: Funktionsprinzip · Domainfreigabe offen · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M20-L03](30-M20-L03.md)
+- [OpenStax – University Physics 2, §8.1](https://openstax.org/books/university-physics-volume-2/pages/8-1-capacitors-and-capacitance) · Fundstelle: §8.1 · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M20-L03](30-M20-L03.md), [M20-L05](30-M20-L05.md)
+- [MIT OCW – Design and Fabrication of Microelectromechanical Devices, Syllabus (2007)](https://ocw.mit.edu/courses/6-777j-design-and-fabrication-of-microelectromechanical-devices-spring-2007/pages/syllabus/) · Fundstelle: Kursziele · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M20-L03](30-M20-L03.md), [M20-L05](30-M20-L05.md)
+- [OpenStax – University Physics 1, §12.2](https://openstax.org/books/university-physics-volume-1/pages/12-2-examples-of-static-equilibrium) · Fundstelle: §12.2, statisches Gleichgewicht · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M20-L04](30-M20-L04.md)
+- [OpenStax – University Physics 1, §5.3](https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law) · L57–70: Kraft und Beschleunigung · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M21-L01](30-M21-L01.md), [M21-L05](30-M21-L05.md)
+- [OpenStax – University Physics 2, §9.4](https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law) · L45–50: ohmscher Widerstand · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M21-L01](30-M21-L01.md)
+- [Python 3.12 – math](https://docs.python.org/3.12/library/math.html) · L70–89: Toleranzvergleich und endliche Werte · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M21-L01](30-M21-L01.md), [M21-L05](30-M21-L05.md)
+- [NumPy 2.5 – Linear algebra](https://numpy.org/doc/stable/reference/routines.linalg.html) · L135–154: Eigenwerte, Rang und lineare Gleichungssysteme · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M21-L02](30-M21-L02.md)
+- [NumPy 2.5 – numpy.linalg.cond](https://numpy.org/doc/stable/reference/generated/numpy.linalg.cond.html) · L144–152: Konditionszahl und Matrixnorm · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M21-L02](30-M21-L02.md)
+- [OpenStax – Calculus 2, §4.2](https://openstax.org/books/calculus-volume-2/pages/4-2-direction-fields-and-numerical-methods) · L176–188, Gl. 4.2: explizites Euler-Verfahren · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M21-L03](30-M21-L03.md), [M21-L05](30-M21-L05.md)
+- [SciPy 1.18 – solve_ivp](https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_ivp.html) · L28–63: Anfangswertproblem und RK-Verfahren · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M21-L03](30-M21-L03.md), [M23-L04](30-M23-L04.md), [M23-L05](30-M23-L05.md), [M24-L02](30-M24-L02.md), [M24-L05](30-M24-L05.md), [M28-L04](30-M28-L04.md), [M30-L02](30-M30-L02.md), [M30-L03](30-M30-L03.md)
+- [NIST TN 1297 – Appendix A](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty) · L155–162, A.3–A.4: Kovarianz und Unsicherheitsfortpflanzung · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M21-L04](30-M21-L04.md), [M21-L05](30-M21-L05.md)
+- [MIT Underactuated Robotics – Acrobots, Cart-Poles, and Quadrotors](https://underactuated.mit.edu/acrobot.html) · Nichtlineare Zustandsmodelle und lokaler Stabilitätsvergleich · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M22-L01](30-M22-L01.md), [M23-L01](30-M23-L01.md), [M25-L02](30-M25-L02.md)
+- [MIT OCW 6.011 – Lecture notes](https://ocw.mit.edu/courses/6-011-signals-systems-and-inference-spring-2018/resources/lecture-notes/) · Vorlesungsindex zu Erreichbarkeit, Beobachtbarkeit und Beobachtern · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M22-L01](30-M22-L01.md), [M22-L02](30-M22-L02.md), [M22-L04](30-M22-L04.md)
+- [SciPy – place_poles](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.place_poles.html) · Polvorgabe für Mehrgrößenmodelle · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M22-L02](30-M22-L02.md), [M22-L03](30-M22-L03.md), [M22-L04](30-M22-L04.md)
+- [MIT Underactuated Robotics – Linear Quadratic Regulators](https://underactuated.mit.edu/lqr.html) · Quadratisches Gütemaß, Rückführung und Riccati-Gleichung · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M22-L03](30-M22-L03.md), [M22-L05](30-M22-L05.md)
+- [SciPy – solve_continuous_are](https://docs.scipy.org/doc/scipy/reference/generated/scipy.linalg.solve_continuous_are.html) · Kontinuierliche algebraische Riccati-Gleichung · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M22-L03](30-M22-L03.md)
+- [MIT OCW 2.160 – Lecture 5](https://ocw.mit.edu/courses/2-160-identification-estimation-and-learning-spring-2006/resources/lecture_5/) · Ressourcenbeschreibung zu Beobachtern und Kalman-Filter · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M22-L04](30-M22-L04.md)
+- [SciPy – solve_discrete_are](https://docs.scipy.org/doc/scipy/reference/generated/scipy.linalg.solve_discrete_are.html) · Diskrete algebraische Riccati-Gleichung · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M22-L05](30-M22-L05.md)
+- [MIT Underactuated Robotics – Multi-Body Dynamics](https://underactuated.mit.edu/multibody.html) · Lagrange-Gleichungen und generalisierte Koordinaten · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M23-L01](30-M23-L01.md), [M23-L02](30-M23-L02.md), [M23-L04](30-M23-L04.md)
+- [MIT OCW – Lecture 4: Coupled Oscillators, Normal Modes](https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/part-i-mechanical-vibrations-and-waves/lecture-4/) · Gekoppelte Oszillatoren (Vorlesungsübersicht) · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M23-L02](30-M23-L02.md), [M23-L03](30-M23-L03.md)
+- [MIT OCW – Response to initial conditions using modal analysis](https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/resources/response-to-initial-conditions-using-modal-analysis/) · Modalentwicklung (Ressourcenbeschreibung) · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M23-L03](30-M23-L03.md), [M23-L05](30-M23-L05.md)
+- [NASA – SEH 4.0 System Design Processes](https://www.nasa.gov/reference/4-0-system-design-processes/) · §4.3–4.4: funktionale Zerlegung und Variantenentscheidung · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M24-L01](30-M24-L01.md), [M24-L02](30-M24-L02.md)
+- [SciPy – least_squares](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.least_squares.html) · Residuen, lokale Minimierung und Parametergrenzen · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M24-L03](30-M24-L03.md)
+- [NumPy – numpy.linalg.svd](https://numpy.org/doc/stable/reference/generated/numpy.linalg.svd.html) · Singulärwerte und Matrixzerlegung · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M24-L03](30-M24-L03.md), [M24-L05](30-M24-L05.md)
+- [SciPy – minimize](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.minimize.html) · skalare Zielfunktion und Nebenbedingungen · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M24-L04](30-M24-L04.md), [M24-L05](30-M24-L05.md)
+- [MIT Underactuated Robotics – Optimization and Mathematical Programming](https://underactuated.mit.edu/optimization.html) · Optimierungsformulierungen, konvexe und nichtkonvexe Probleme · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M24-L04](30-M24-L04.md)
+- [Russ Tedrake – Underactuated Robotics, Ch. 9: Lyapunov Analysis](https://underactuated.mit.edu/lyapunov.html) · Lyapunov-Kriterien · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M25-L01](30-M25-L01.md)
+- [Russ Tedrake – Underactuated Robotics, Ch. 13: Robust and Stochastic Control](https://underactuated.mit.edu/robust.html) · beschränkte Unsicherheiten und robuste Dynamik · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M25-L03](30-M25-L03.md), [M25-L05](30-M25-L05.md), [M30-L04](30-M30-L04.md)
+- [Russ Tedrake – Underactuated Robotics, Ch. 10: Trajectory Optimization](https://underactuated.mit.edu/trajopt.html?chapter=drake) · Model Predictive Control; erneute Optimierung · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M25-L04](30-M25-L04.md)
+- [Lynch & Park – Modern Robotics, 8.1.3: Understanding the Mass Matrix](https://modernrobotics.northwestern.edu/nu-gm-book-resource/8-1-3-understanding-the-mass-matrix/) · Trägheit und Gelenkbeschleunigung · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M26-L01](30-M26-L01.md)
+- [Fasse & Wavering / NIST – Configuration Estimation of Gough-Stewart Platforms Using Extended Kalman Filtering](https://www.nist.gov/publications/configuration-estimation-gough-stewart-platforms-using-extended-kalman-filtering) · Abstract: Anwendung der Sensorfusion; eigene skalare Herleitung · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M26-L03](30-M26-L03.md)
+- [Russ Tedrake – Underactuated Robotics: Planning Under Uncertainty (draft)](https://underactuated.mit.edu/belief.html) · Planung bei unbekanntem Zustand; eigene geometrische Intervallrechnung und Bayes-Zweizustandsmodell · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M26-L04](30-M26-L04.md)
+- [NIST – e-Handbook of Statistical Methods: Exponential Distribution](https://www.itl.nist.gov/div898/handbook/eda/section3/eda3667.htm) · Survival Function und konstante Hazardrate · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M27-L01](30-M27-L01.md)
+- [NASA – Software Engineering Handbook: 8.57 Testing Analysis](https://swehb.nasa.gov/spaces/SWEHBVD/pages/102695752/8.57%2B-%2BTesting%2BAnalysis) · Software Fault Injection und Testanalyse · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M27-L02](30-M27-L02.md), [M27-L05](30-M27-L05.md)
+- [Texas Instruments – CapTIvate Technology Guide: Design Guide](https://software-dl.ti.com/msp430/msp430_public_sw/mcu/msp430/MSPWare/2_40_00_37/exports/MSPWare_2_40_00_37/captivate/docs/users_guide/html/ch_design.html) · Aggressor-Victim Philosophy; kapazitive Kopplung · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M27-L03](30-M27-L03.md)
+- [NIST – e-Handbook: Shewhart X-bar and R and S Control Charts](https://itl.nist.gov/div898/handbook/pmc/section3/pmc321.htm) · Average Run Length und Fehlalarme · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M27-L04](30-M27-L04.md)
+- [COMSOL 6.3 – About Piezoelectric Materials](https://doc.comsol.com/6.3/doc/com.comsol.help.sme/sme_ug_modeling.05.107.html) · Dehnungs-Ladungs-Form; eigenes reduziertes Modell · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M28-L01](30-M28-L01.md), [M28-L03](30-M28-L03.md)
+- [Physik Instrumente – Displacement Behavior](https://www.pionline.it/en/expertise/technology/piezo-technology/properties-piezo-actuators/displacement-behavior) · Hystereseabschnitt; keine Herstellerwerte übernommen · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M28-L02](30-M28-L02.md)
+- [UC Berkeley – PTIDES: Programming Temporally Integrated Distributed Embedded Systems](https://ptolemy.berkeley.edu/projects/summaries/09/PTIDES.htm) · zeitliche Anforderungen verteilter Systeme; eigene vereinfachte Rechnung · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M29-L01](30-M29-L01.md), [M29-L04](30-M29-L04.md), [M29-L05](30-M29-L05.md)
