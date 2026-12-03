@@ -2,9 +2,9 @@
 document_id: "university_mechatronics_de:quellenverzeichnis"
 series_id: "university_mechatronics_de:_index"
 series_part: 134
-document_version: "1.6.1"
+document_version: "1.6.2"
 created: "2026-11-28"
-updated: "2026-12-01"
+updated: "2026-12-03"
 title: "Quellenverzeichnis"
 author: "Stephan Kühn"
 document_type: "Begleitseite"
@@ -192,3 +192,6 @@ license: "CC BY-NC-SA 4.0 International"
 - [COMSOL 6.3 – About Piezoelectric Materials](https://doc.comsol.com/6.3/doc/com.comsol.help.sme/sme_ug_modeling.05.107.html) · Dehnungs-Ladungs-Form; eigenes reduziertes Modell · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M28-L01](30-M28-L01.md), [M28-L03](30-M28-L03.md)
 - [Physik Instrumente – Displacement Behavior](https://www.pionline.it/en/expertise/technology/piezo-technology/properties-piezo-actuators/displacement-behavior) · Hystereseabschnitt; keine Herstellerwerte übernommen · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M28-L02](30-M28-L02.md)
 - [UC Berkeley – PTIDES: Programming Temporally Integrated Distributed Embedded Systems](https://ptolemy.berkeley.edu/projects/summaries/09/PTIDES.htm) · zeitliche Anforderungen verteilter Systeme; eigene vereinfachte Rechnung · Zuletzt abgerufen: 2026-11-29 · Lektionen: [M29-L01](30-M29-L01.md), [M29-L04](30-M29-L04.md), [M29-L05](30-M29-L05.md)
+- [MathWorks – Field-Weakening Control](https://www.mathworks.com/discovery/field-weakening-control.html) · Abb. 1–3: negativer d-Strom, Spannungsellipse und Stromkreis; eigenes Rechenbeispiel · Zuletzt abgerufen: 2026-12-03 · Inhaltlich geprüft: 2026-12-03 · Lektionen: [M14-L01](30-M14-L01.md)
+- [OpenStax – University Physics Volume 2, 8.3 Energy Stored in a Capacitor](https://openstax.org/books/university-physics-volume-2/pages/8-3-energy-stored-in-a-capacitor) · Gl. 8.10: Kondensatorenergie; eigene Zwischenkreisbilanz · Zuletzt abgerufen: 2026-12-03 · Inhaltlich geprüft: 2026-12-03 · Lektionen: [M14-L05](30-M14-L05.md)
+- [IBM Cloud Docs – Understanding high availability](https://cloud.ibm.com/docs/resiliency?topic=resiliency-understanding-ha) · Abschnitt Formula for high availability: Betriebs- und Reparaturzeit; eigene Redundanzrechnung · Zuletzt abgerufen: 2026-12-03 · Inhaltlich geprüft: 2026-12-03 · Lektionen: [M27-L01](30-M27-L01.md)
